@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>京未来 Robotics — 炒飯ロボット Paratto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVIGATION ========== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-jp">京未来</span>
+      <span class="logo-en">Robotics</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">ホーム</a></li>
+      <li><a href="product.html">製品 Paratto</a></li>
+      <li><a href="cases.html">導入事例</a></li>
+      <li><a href="about.html">企業紹介</a></li>
+      <li><a href="contact.html" class="nav-cta">お問い合わせ</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="メニュー">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section class="hero">
+  <div class="hero-bg">
+    <img src="assets/hero-fried-rice.png" alt="Paratto 炒飯ロボット" class="hero-img">
+    <div class="hero-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">炒飯ロボット — 業務用 自動調理機</div>
+    <h1 class="hero-title">
+      <span class="hero-title-main">炒飯が、<br>変わる。</span>
+      <span class="hero-title-sub">Paratto</span>
+    </h1>
+    <p class="hero-desc">
+      1バッチ5kg（約17人前）の本格炒飯を、<br>
+      ボタン一つで。卓上設置・工事不要。
+    </p>
+    <div class="hero-actions">
+      <a href="product.html" class="btn-primary">製品詳細を見る</a>
+      <a href="contact.html" class="btn-outline">資料請求・お問い合わせ</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">5<small>kg</small></span>
+        <span class="stat-label">1バッチあたり</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">約17<small>人前</small></span>
+        <span class="stat-label">一度に提供可能</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-item">
+        <span class="stat-num">4.9<small>ヶ月</small></span>
+        <span class="stat-label">投資回収期間（目安）</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FEATURES STRIP ========== -->
+<section class="features-strip">
+  <div class="container">
+    <div class="strip-grid">
+      <div class="strip-item">
+        <div class="strip-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="8" y="12" width="32" height="24" rx="4" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M16 20h16M16 28h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3>卓上コンパクト</h3>
+        <p>既存のキッチンに設置可能。<br>大規模な工事は一切不要。</p>
+      </div>
+      <div class="strip-item">
+        <div class="strip-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M24 14v10l6 4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>5kg 大量炒め</h3>
+        <p>1バッチ約10〜15分。<br>ランチピークも安定対応。</p>
+      </div>
+      <div class="strip-item">
+        <div class="strip-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="8" width="28" height="32" rx="4" stroke="currentColor" stroke-width="2.5"/>
+            <rect x="16" y="18" width="16" height="10" rx="2" fill="currentColor" opacity="0.2"/>
+            <circle cx="24" cy="23" r="3" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3>全自動スマート操作</h3>
+        <p>Androidタッチパネル搭載。<br>未経験スタッフでも即日稼働。</p>
+      </div>
+      <div class="strip-item">
+        <div class="strip-icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 36l8-12 6 8 5-7 7 11" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="36" cy="14" r="6" stroke="currentColor" stroke-width="2.5"/>
+            <path d="M34 14l1.5 1.5L38 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>約4.9ヶ月で回収</h3>
+        <p>日均25人前・売価¥980の<br>標準試算による目安。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PRODUCT INTRO ========== -->
+<section class="product-intro section-dark">
+  <div class="container grid-2col">
+    <div class="text-block">
+      <div class="section-tag">製品紹介</div>
+      <h2 class="section-title">Paratto とは？</h2>
+      <p class="section-body">
+        Paratto（パラット）は、<strong>京未来 Robotics</strong> が提供する業務用全自動炒飯ロボットです。
+        卓上サイズでありながら1バッチ5kg・約17人前の炒飯を均一なクオリティで仕上げます。
+      </p>
+      <p class="section-body">
+        炒飯専用のAI制御アルゴリズムにより、熟練シェフの技を再現。
+        アンドロイドタッチパネルから食材・火加減・炒め時間を選択するだけで、
+        誰でも本格的な炒飯を量産できます。
+      </p>
+      <ul class="check-list">
+        <li>220V 単相電源対応・最大5,000W</li>
+        <li>304ステンレス鋼（食品グレード）</li>
+        <li>電磁加熱（IH）方式で安全・清潔</li>
+        <li>約60kg・卓上設置・工事不要</li>
+      </ul>
+      <a href="product.html" class="btn-primary mt-20">詳細スペックを確認する →</a>
+    </div>
+    <div class="img-block">
+      <img src="assets/fried-rice-2.png" alt="Paratto 炒飯" class="rounded-img">
+      <div class="img-badge">¥2,400,000<small>（税別）</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== BEFORE / AFTER ========== -->
+<section class="compare section-light">
+  <div class="container">
+    <div class="section-header center">
+      <div class="section-tag">課題解決</div>
+      <h2 class="section-title">Paratto 導入前・後の比較</h2>
+    </div>
+    <div class="compare-grid">
+      <div class="compare-card before">
+        <div class="compare-label"><span class="tag-before">導入前</span> 従来の手動調理</div>
+        <img src="assets/before.png" alt="従来の手動調理">
+        <ul class="compare-list">
+          <li>熟練シェフが必要 — 人件費・採用コスト大</li>
+          <li>高温・重労働でスタッフの負担が高い</li>
+          <li>ピーク時に品質・供給量が不安定</li>
+          <li>担当者不在時は提供できない</li>
+        </ul>
+      </div>
+      <div class="compare-arrow">
+        <svg viewBox="0 0 40 40" fill="none"><path d="M8 20h24M24 12l8 8-8 8" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="compare-card after">
+        <div class="compare-label"><span class="tag-after">導入後</span> Paratto</div>
+        <img src="assets/after.png" alt="Paratto 導入後">
+        <ul class="compare-list">
+          <li>パートスタッフがボタン操作だけで対応可能</li>
+          <li>安定した品質・大量供給を24時間維持</li>
+          <li>シェフは高付加価値メニューに集中できる</li>
+          <li>人件費・教育コストを大幅に削減</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== USE CASES PREVIEW ========== -->
+<section class="usecases section-dark">
+  <div class="container">
+    <div class="section-header center">
+      <div class="section-tag">業態別対応</div>
+      <h2 class="section-title">こんなお店に選ばれています</h2>
+    </div>
+    <div class="usecase-grid">
+      <div class="usecase-card">
+        <div class="usecase-icon">🍗</div>
+        <h4>唐揚げ・単品外販店</h4>
+        <p>炒飯を新メニューとして追加。<br>新たな収益源を構築。</p>
+      </div>
+      <div class="usecase-card">
+        <div class="usecase-icon">🥘</div>
+        <h4>中華料理店</h4>
+        <p>ピーク時に炒飯をロボットに任せ、<br>シェフは主菜に集中。</p>
+      </div>
+      <div class="usecase-card">
+        <div class="usecase-icon">📦</div>
+        <h4>弁当・テイクアウト専門店</h4>
+        <p>パートスタッフで炒飯を量産。<br>安定した品質で大量出荷。</p>
+      </div>
+      <div class="usecase-card">
+        <div class="usecase-icon">🏨</div>
+        <h4>宴会場・ホテル</h4>
+        <p>団体食・宴会の炒飯を<br>安定してまとめて提供。</p>
+      </div>
+      <div class="usecase-card">
+        <div class="usecase-icon">🏢</div>
+        <h4>社員食堂</h4>
+        <p>ランチピークに安定した<br>炒飯供給を実現。</p>
+      </div>
+      <div class="usecase-card">
+        <div class="usecase-icon">🛒</div>
+        <h4>スーパー・惣菜売場</h4>
+        <p>店内製造の炒飯ラインを<br>少人数で運営可能。</p>
+      </div>
+    </div>
+    <div class="center mt-40">
+      <a href="cases.html" class="btn-outline-light">導入事例をすべて見る →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ROI BANNER ========== -->
+<section class="roi-banner">
+  <div class="container">
+    <div class="roi-inner">
+      <div class="roi-text">
+        <h2>約4.9ヶ月で<br>投資回収</h2>
+        <p>炒飯1人前¥980・1日25人前販売の試算</p>
+      </div>
+      <div class="roi-numbers">
+        <div class="roi-item">
+          <span class="roi-num">¥980</span>
+          <span class="roi-lab">販売価格 / 人前（目安）</span>
+        </div>
+        <div class="roi-item">
+          <span class="roi-num">25<small>人前</small></span>
+          <span class="roi-lab">1日平均販売数</span>
+        </div>
+        <div class="roi-item">
+          <span class="roi-num">¥735,000</span>
+          <span class="roi-lab">月間売上（目安）</span>
+        </div>
+      </div>
+      <a href="contact.html" class="btn-primary">無料で試算シートを受け取る</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section class="cta-section">
+  <div class="container center">
+    <h2>まずは資料請求から</h2>
+    <p>製品カタログ・コスト試算表を無料でお送りします。<br>導入のご相談もお気軽にどうぞ。</p>
+    <a href="contact.html" class="btn-primary large">お問い合わせ・資料請求</a>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <span class="logo-jp">京未来</span>
+          <span class="logo-en">Robotics</span>
+        </div>
+        <p>業務用調理ロボットの企画・販売・サポートを行う専門商社です。</p>
+      </div>
+      <div class="footer-links">
+        <h5>ページ</h5>
+        <ul>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="product.html">製品 Paratto</a></li>
+          <li><a href="cases.html">導入事例</a></li>
+          <li><a href="about.html">企業紹介</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h5>お問い合わせ</h5>
+        <p>📧 info@kyomirai-robotics.jp<br>
+           📞 0X-XXXX-XXXX<br>
+           〒XXX-XXXX 東京都XX区XXXXXX</p>
+        <p class="footer-hours">平日 9:00〜18:00 対応</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 京未来 Robotics. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
